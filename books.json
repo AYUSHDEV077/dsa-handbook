@@ -1,0 +1,745 @@
+{
+  "version": 1,
+  "link_rule": "pdf_page = printed_page + pdf_page_offset. In docs write {{BOOKID_URL}}#page=<pdf_page>; hooks/books.py resolves it to base_url (a path relative to the repo root, served from local-books/) when the PDF exists locally, else to public_url if set, else to the book entry on the Sources page.",
+  "books": [
+    {
+      "id": "CLRS",
+      "title": "Introduction to Algorithms",
+      "edition": "3rd edition",
+      "authors": [
+        "Thomas H. Cormen",
+        "Charles E. Leiserson",
+        "Ronald L. Rivest",
+        "Clifford Stein"
+      ],
+      "publisher": "MIT Press",
+      "year": 2009,
+      "code_language": "Pseudocode",
+      "base_url": "local-books/CLRS.pdf",
+      "public_url": "",
+      "url_placeholder": "{{CLRS_URL}}",
+      "source_file": "af44f151-Cormen_Introduction_to_Algorithms.pdf",
+      "pdf_pages": 1313,
+      "pdf_page_offset": 21,
+      "notes": "Deepest proofs and analysis; reference for complexity math, graphs, DP, advanced structures.",
+      "chapters": [
+        {
+          "id": "1",
+          "title": "The Role of Algorithms in Computing",
+          "printed_start": 5,
+          "printed_end": 15
+        },
+        {
+          "id": "2",
+          "title": "Getting Started",
+          "printed_start": 16,
+          "printed_end": 42
+        },
+        {
+          "id": "3",
+          "title": "Growth of Functions",
+          "printed_start": 43,
+          "printed_end": 64
+        },
+        {
+          "id": "4",
+          "title": "Divide-and-Conquer",
+          "printed_start": 65,
+          "printed_end": 113
+        },
+        {
+          "id": "5",
+          "title": "Probabilistic Analysis and Randomized Algorithms",
+          "printed_start": 114,
+          "printed_end": 150
+        },
+        {
+          "id": "6",
+          "title": "Heapsort",
+          "printed_start": 151,
+          "printed_end": 169
+        },
+        {
+          "id": "7",
+          "title": "Quicksort",
+          "printed_start": 170,
+          "printed_end": 190
+        },
+        {
+          "id": "8",
+          "title": "Sorting in Linear Time",
+          "printed_start": 191,
+          "printed_end": 212
+        },
+        {
+          "id": "9",
+          "title": "Medians and Order Statistics",
+          "printed_start": 213,
+          "printed_end": 231
+        },
+        {
+          "id": "10",
+          "title": "Elementary Data Structures",
+          "printed_start": 232,
+          "printed_end": 252
+        },
+        {
+          "id": "11",
+          "title": "Hash Tables",
+          "printed_start": 253,
+          "printed_end": 285
+        },
+        {
+          "id": "12",
+          "title": "Binary Search Trees",
+          "printed_start": 286,
+          "printed_end": 307
+        },
+        {
+          "id": "13",
+          "title": "Red-Black Trees",
+          "printed_start": 308,
+          "printed_end": 338
+        },
+        {
+          "id": "14",
+          "title": "Augmenting Data Structures",
+          "printed_start": 339,
+          "printed_end": 358
+        },
+        {
+          "id": "15",
+          "title": "Dynamic Programming",
+          "printed_start": 359,
+          "printed_end": 413
+        },
+        {
+          "id": "16",
+          "title": "Greedy Algorithms",
+          "printed_start": 414,
+          "printed_end": 450
+        },
+        {
+          "id": "17",
+          "title": "Amortized Analysis",
+          "printed_start": 451,
+          "printed_end": 483
+        },
+        {
+          "id": "18",
+          "title": "B-Trees",
+          "printed_start": 484,
+          "printed_end": 504
+        },
+        {
+          "id": "19",
+          "title": "Fibonacci Heaps",
+          "printed_start": 505,
+          "printed_end": 530
+        },
+        {
+          "id": "20",
+          "title": "van Emde Boas Trees",
+          "printed_start": 531,
+          "printed_end": 560
+        },
+        {
+          "id": "21",
+          "title": "Data Structures for Disjoint Sets",
+          "printed_start": 561,
+          "printed_end": 588
+        },
+        {
+          "id": "22",
+          "title": "Elementary Graph Algorithms",
+          "printed_start": 589,
+          "printed_end": 623
+        },
+        {
+          "id": "23",
+          "title": "Minimum Spanning Trees",
+          "printed_start": 624,
+          "printed_end": 642
+        },
+        {
+          "id": "24",
+          "title": "Single-Source Shortest Paths",
+          "printed_start": 643,
+          "printed_end": 683
+        },
+        {
+          "id": "25",
+          "title": "All-Pairs Shortest Paths",
+          "printed_start": 684,
+          "printed_end": 707
+        },
+        {
+          "id": "26",
+          "title": "Maximum Flow",
+          "printed_start": 708,
+          "printed_end": 771
+        },
+        {
+          "id": "27",
+          "title": "Multithreaded Algorithms",
+          "printed_start": 772,
+          "printed_end": 812
+        },
+        {
+          "id": "28",
+          "title": "Matrix Operations",
+          "printed_start": 813,
+          "printed_end": 842
+        },
+        {
+          "id": "29",
+          "title": "Linear Programming",
+          "printed_start": 843,
+          "printed_end": 897
+        },
+        {
+          "id": "30",
+          "title": "Polynomials and the FFT",
+          "printed_start": 898,
+          "printed_end": 925
+        },
+        {
+          "id": "31",
+          "title": "Number-Theoretic Algorithms",
+          "printed_start": 926,
+          "printed_end": 984
+        },
+        {
+          "id": "32",
+          "title": "String Matching",
+          "printed_start": 985,
+          "printed_end": 1013
+        },
+        {
+          "id": "33",
+          "title": "Computational Geometry",
+          "printed_start": 1014,
+          "printed_end": 1047
+        },
+        {
+          "id": "34",
+          "title": "NP-Completeness",
+          "printed_start": 1048,
+          "printed_end": 1105
+        },
+        {
+          "id": "35",
+          "title": "Approximation Algorithms",
+          "printed_start": 1106,
+          "printed_end": 1144
+        },
+        {
+          "id": "A",
+          "title": "Summations",
+          "printed_start": 1145,
+          "printed_end": 1157
+        },
+        {
+          "id": "B",
+          "title": "Sets, Etc.",
+          "printed_start": 1158,
+          "printed_end": 1182
+        },
+        {
+          "id": "C",
+          "title": "Counting and Probability",
+          "printed_start": 1183,
+          "printed_end": 1216
+        },
+        {
+          "id": "D",
+          "title": "Matrices",
+          "printed_start": 1217,
+          "printed_end": 1230
+        }
+      ]
+    },
+    {
+      "id": "KT",
+      "title": "Algorithm Design",
+      "edition": "1st edition",
+      "authors": [
+        "Jon Kleinberg",
+        "Éva Tardos"
+      ],
+      "publisher": "Pearson / Addison-Wesley",
+      "year": 2006,
+      "code_language": "Pseudocode",
+      "base_url": "local-books/KT.pdf",
+      "public_url": "",
+      "url_placeholder": "{{KT_URL}}",
+      "source_file": "a30fa6c1-9ce98c127c79e548ebea18966f526ae9.pdf",
+      "pdf_pages": 864,
+      "pdf_page_offset": 26,
+      "notes": "Best intuition for greedy proofs, DP design, network flow, NP-completeness; many solved exercises.",
+      "chapters": [
+        {
+          "id": "1",
+          "title": "Introduction: Some Representative Problems",
+          "printed_start": 1,
+          "printed_end": 28
+        },
+        {
+          "id": "2",
+          "title": "Basics of Algorithm Analysis",
+          "printed_start": 29,
+          "printed_end": 72
+        },
+        {
+          "id": "3",
+          "title": "Graphs",
+          "printed_start": 73,
+          "printed_end": 114
+        },
+        {
+          "id": "4",
+          "title": "Greedy Algorithms",
+          "printed_start": 115,
+          "printed_end": 208
+        },
+        {
+          "id": "5",
+          "title": "Divide and Conquer",
+          "printed_start": 209,
+          "printed_end": 250
+        },
+        {
+          "id": "6",
+          "title": "Dynamic Programming",
+          "printed_start": 251,
+          "printed_end": 336
+        },
+        {
+          "id": "7",
+          "title": "Network Flow",
+          "printed_start": 337,
+          "printed_end": 450
+        },
+        {
+          "id": "8",
+          "title": "NP and Computational Intractability",
+          "printed_start": 451,
+          "printed_end": 530
+        },
+        {
+          "id": "9",
+          "title": "PSPACE: A Class of Problems beyond NP",
+          "printed_start": 531,
+          "printed_end": 552
+        },
+        {
+          "id": "10",
+          "title": "Extending the Limits of Tractability",
+          "printed_start": 553,
+          "printed_end": 598
+        },
+        {
+          "id": "11",
+          "title": "Approximation Algorithms",
+          "printed_start": 599,
+          "printed_end": 660
+        },
+        {
+          "id": "12",
+          "title": "Local Search",
+          "printed_start": 661,
+          "printed_end": 706
+        },
+        {
+          "id": "13",
+          "title": "Randomized Algorithms",
+          "printed_start": 707,
+          "printed_end": 794
+        }
+      ]
+    },
+    {
+      "id": "WEISS",
+      "title": "Data Structures and Algorithm Analysis in C++",
+      "edition": "4th edition",
+      "authors": [
+        "Mark Allen Weiss"
+      ],
+      "publisher": "Pearson",
+      "year": 2014,
+      "code_language": "C++11",
+      "base_url": "local-books/WEISS.pdf",
+      "public_url": "",
+      "url_placeholder": "{{WEISS_URL}}",
+      "source_file": "9cd66070-DataStructures.pdf",
+      "pdf_pages": 654,
+      "pdf_page_offset": 19,
+      "notes": "Primary reference for C++ idioms (Big-Five, templates, STL) and the widest coverage of heaps and trees.",
+      "chapters": [
+        {
+          "id": "1",
+          "title": "Programming: A General Overview",
+          "printed_start": 1,
+          "printed_end": 50
+        },
+        {
+          "id": "2",
+          "title": "Algorithm Analysis",
+          "printed_start": 51,
+          "printed_end": 76
+        },
+        {
+          "id": "3",
+          "title": "Lists, Stacks, and Queues",
+          "printed_start": 77,
+          "printed_end": 120
+        },
+        {
+          "id": "4",
+          "title": "Trees",
+          "printed_start": 121,
+          "printed_end": 192
+        },
+        {
+          "id": "5",
+          "title": "Hashing",
+          "printed_start": 193,
+          "printed_end": 244
+        },
+        {
+          "id": "6",
+          "title": "Priority Queues (Heaps)",
+          "printed_start": 245,
+          "printed_end": 290
+        },
+        {
+          "id": "7",
+          "title": "Sorting",
+          "printed_start": 291,
+          "printed_end": 350
+        },
+        {
+          "id": "8",
+          "title": "The Disjoint Sets Class",
+          "printed_start": 351,
+          "printed_end": 378
+        },
+        {
+          "id": "9",
+          "title": "Graph Algorithms",
+          "printed_start": 379,
+          "printed_end": 448
+        },
+        {
+          "id": "10",
+          "title": "Algorithm Design Techniques",
+          "printed_start": 449,
+          "printed_end": 532
+        },
+        {
+          "id": "11",
+          "title": "Amortized Analysis",
+          "printed_start": 533,
+          "printed_end": 558
+        },
+        {
+          "id": "12",
+          "title": "Advanced Data Structures and Implementation",
+          "printed_start": 559,
+          "printed_end": 614
+        }
+      ]
+    },
+    {
+      "id": "HSF",
+      "title": "Fundamentals of Data Structures in C",
+      "edition": "1st edition",
+      "authors": [
+        "Ellis Horowitz",
+        "Sartaj Sahni",
+        "Susan Anderson-Freed"
+      ],
+      "publisher": "Computer Science Press (W. H. Freeman)",
+      "year": 1993,
+      "code_language": "ANSI C",
+      "base_url": "local-books/HSF.pdf",
+      "public_url": "",
+      "url_placeholder": "{{HSF_URL}}",
+      "source_file": "f35d7f84-fundamentals-of-data-structures-in-c-by-ellis-horowitz-sartaj-sahni-and-susan-anderson-freed.pdf",
+      "pdf_pages": 602,
+      "pdf_page_offset": 16,
+      "notes": "Primary reference for pure-C implementations (pointers, malloc/free, linked structures). Scanned with OCR: search inside the PDF can be unreliable.",
+      "chapters": [
+        {
+          "id": "1",
+          "title": "Basic Concepts",
+          "printed_start": 1,
+          "printed_end": 48
+        },
+        {
+          "id": "2",
+          "title": "Arrays And Structures",
+          "printed_start": 49,
+          "printed_end": 100
+        },
+        {
+          "id": "3",
+          "title": "Stacks And Queues",
+          "printed_start": 101,
+          "printed_end": 134
+        },
+        {
+          "id": "4",
+          "title": "Lists",
+          "printed_start": 135,
+          "printed_end": 185
+        },
+        {
+          "id": "5",
+          "title": "Trees",
+          "printed_start": 186,
+          "printed_end": 256
+        },
+        {
+          "id": "6",
+          "title": "Graphs",
+          "printed_start": 257,
+          "printed_end": 318
+        },
+        {
+          "id": "7",
+          "title": "Sorting",
+          "printed_start": 319,
+          "printed_end": 394
+        },
+        {
+          "id": "8",
+          "title": "Hashing",
+          "printed_start": 395,
+          "printed_end": 429
+        },
+        {
+          "id": "9",
+          "title": "Heap Structures",
+          "printed_start": 430,
+          "printed_end": 469
+        },
+        {
+          "id": "10",
+          "title": "Search Structures",
+          "printed_start": 470,
+          "printed_end": 569
+        }
+      ]
+    },
+    {
+      "id": "MR",
+      "title": "Problem Solving with Algorithms and Data Structures",
+      "edition": "Release 3.0",
+      "authors": [
+        "Brad Miller",
+        "David Ranum"
+      ],
+      "publisher": "Runestone Interactive (online edition)",
+      "year": 2013,
+      "code_language": "Python 3",
+      "base_url": "local-books/MR.pdf",
+      "public_url": "",
+      "url_placeholder": "{{MR_URL}}",
+      "source_file": "b44e7380-ProblemSolvingwithAlgorithmsandDataStructures.pdf",
+      "pdf_pages": 240,
+      "pdf_page_offset": 4,
+      "notes": "Gentle intuition and visuals. This PDF covers chapters 1–6 only (through trees and heaps); there is no graph chapter.",
+      "chapters": [
+        {
+          "id": "1",
+          "title": "Introduction",
+          "printed_start": 3,
+          "printed_end": 40
+        },
+        {
+          "id": "2",
+          "title": "Algorithm Analysis",
+          "printed_start": 41,
+          "printed_end": 60
+        },
+        {
+          "id": "3",
+          "title": "Basic Data Structures",
+          "printed_start": 61,
+          "printed_end": 116
+        },
+        {
+          "id": "4",
+          "title": "Recursion",
+          "printed_start": 117,
+          "printed_end": 146
+        },
+        {
+          "id": "5",
+          "title": "Sorting and Searching",
+          "printed_start": 147,
+          "printed_end": 184
+        },
+        {
+          "id": "6",
+          "title": "Trees and Tree Algorithms",
+          "printed_start": 185,
+          "printed_end": 234
+        },
+        {
+          "id": "7",
+          "title": "JSON",
+          "printed_start": 235,
+          "printed_end": 235
+        }
+      ]
+    },
+    {
+      "id": "DSAME",
+      "title": "Data Structures and Algorithms Made Easy",
+      "edition": "5th edition",
+      "authors": [
+        "Narasimha Karumanchi"
+      ],
+      "publisher": "CareerMonk Publications",
+      "year": 2017,
+      "code_language": "C",
+      "base_url": "local-books/DSAME.pdf",
+      "public_url": "",
+      "url_placeholder": "{{DSAME_URL}}",
+      "source_file": "4f91b8db-dae0-4737-8194-94ad5a70b1f8.pdf",
+      "pdf_pages": 827,
+      "pdf_page_offset": 0,
+      "notes": "Interview-style problem banks (“Problems & Solutions” sections) used for practice sets. Printed page numbers equal PDF page numbers.",
+      "chapters": [
+        {
+          "id": "1",
+          "title": "Introduction",
+          "printed_start": 15,
+          "printed_end": 60
+        },
+        {
+          "id": "2",
+          "title": "Recursion and Backtracking",
+          "printed_start": 61,
+          "printed_end": 72
+        },
+        {
+          "id": "3",
+          "title": "Linked Lists",
+          "printed_start": 73,
+          "printed_end": 161
+        },
+        {
+          "id": "4",
+          "title": "Stacks",
+          "printed_start": 162,
+          "printed_end": 203
+        },
+        {
+          "id": "5",
+          "title": "Queues",
+          "printed_start": 204,
+          "printed_end": 222
+        },
+        {
+          "id": "6",
+          "title": "Trees",
+          "printed_start": 223,
+          "printed_end": 367
+        },
+        {
+          "id": "7",
+          "title": "Priority Queues and Heaps",
+          "printed_start": 368,
+          "printed_end": 407
+        },
+        {
+          "id": "8",
+          "title": "Disjoint Sets ADT",
+          "printed_start": 408,
+          "printed_end": 424
+        },
+        {
+          "id": "9",
+          "title": "Graph Algorithms",
+          "printed_start": 425,
+          "printed_end": 502
+        },
+        {
+          "id": "10",
+          "title": "Sorting",
+          "printed_start": 503,
+          "printed_end": 545
+        },
+        {
+          "id": "11",
+          "title": "Searching",
+          "printed_start": 546,
+          "printed_end": 588
+        },
+        {
+          "id": "12",
+          "title": "Selection Algorithms [Medians]",
+          "printed_start": 589,
+          "printed_end": 604
+        },
+        {
+          "id": "13",
+          "title": "Symbol Tables",
+          "printed_start": 605,
+          "printed_end": 608
+        },
+        {
+          "id": "14",
+          "title": "Hashing",
+          "printed_start": 609,
+          "printed_end": 638
+        },
+        {
+          "id": "15",
+          "title": "String Algorithms",
+          "printed_start": 639,
+          "printed_end": 683
+        },
+        {
+          "id": "16",
+          "title": "Algorithms Design Techniques",
+          "printed_start": 684,
+          "printed_end": 688
+        },
+        {
+          "id": "17",
+          "title": "Greedy Algorithms",
+          "printed_start": 689,
+          "printed_end": 704
+        },
+        {
+          "id": "18",
+          "title": "Divide and Conquer Algorithms",
+          "printed_start": 705,
+          "printed_end": 732
+        },
+        {
+          "id": "19",
+          "title": "Dynamic Programming",
+          "printed_start": 733,
+          "printed_end": 793
+        },
+        {
+          "id": "20",
+          "title": "Complexity Classes",
+          "printed_start": 794,
+          "printed_end": 806
+        },
+        {
+          "id": "21",
+          "title": "Miscellaneous Concepts",
+          "printed_start": 807,
+          "printed_end": 826
+        }
+      ]
+    }
+  ]
+}

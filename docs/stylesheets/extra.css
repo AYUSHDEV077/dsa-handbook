@@ -1,0 +1,20 @@
+/* Handbook-specific styling on top of Material. */
+
+/* Sources & Book References table at the top of every topic page */
+.md-typeset .sources + .md-typeset__scrollwrap table {
+  font-size: 0.72rem;
+}
+.md-typeset .sources {
+  border-left: 0.2rem solid var(--md-accent-fg-color);
+  padding-left: 0.8rem;
+}
+
+/* Status badges in generated tables */
+.md-typeset .status-done { color: #2e7d32; }
+.md-typeset .status-draft { color: #f9a825; }
+.md-typeset .status-planned { color: var(--md-default-fg-color--light); }
+
+/* Long source listings: keep them readable without swallowing the page */
+.md-typeset .tabbed-block pre > code {
+  max-height: 42rem;
+}

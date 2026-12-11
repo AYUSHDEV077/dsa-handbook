@@ -1,0 +1,24 @@
+# Book PDFs stay on your machine (copyrighted; also large). See README.md for file names.
+local-books/
+
+# MkDocs output
+site/
+.cache/
+
+# Compiled test binaries
+build/
+*.o
+*.out
+a.out
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Editors / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

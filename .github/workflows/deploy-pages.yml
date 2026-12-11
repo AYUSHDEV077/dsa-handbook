@@ -1,0 +1,78 @@
+name: Build & deploy GitHub Pages
+
+# Pushes to main build and deploy the site. Pull requests only build it (strict mode),
+# so broken links, missing snippets or bad citations are caught before merging.
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: pages-${{ github.ref }}
+  cancel-in-progress: ${{ github.event_name == 'pull_request' }}
+
+jobs:
+  test:
+    name: Test code (sanitized)
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+      - name: Compile and run every program
+        run: bash scripts/run_tests.sh
+
+  build:
+    name: Build site (strict)
+    needs: test
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+          cache-dependency-path: requirements.txt
+
+      - name: Install MkDocs
+        run: pip install -r requirements.txt
+
+      - name: Regenerate Sources page and module indexes
+        run: python scripts/gen_sources.py
+
+      - name: Warn if generated pages were not committed
+        run: |
+          if ! git diff --quiet -- docs; then
+            echo "::warning::docs/sources.md or a module index.md was stale; run 'python scripts/gen_sources.py' and commit."
+            git diff --stat -- docs
+          fi
+
+      - name: Build
+        run: mkdocs build --strict
+
+      - name: Upload Pages artifact
+        if: github.event_name != 'pull_request'
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: site
+
+  deploy:
+    name: Deploy to GitHub Pages
+    if: github.event_name != 'pull_request' && github.ref == 'refs/heads/main'
+    needs: build
+    runs-on: ubuntu-24.04
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Configure Pages
+        uses: actions/configure-pages@v5
+      - name: Deploy
+        id: deployment
+        uses: actions/deploy-pages@v4
