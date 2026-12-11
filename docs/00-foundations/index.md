@@ -4,12 +4,12 @@
 
 **Prerequisites:** —
 
-0 of 6 topics done. ★ marks optional topics, scheduled after the core track.
+2 of 6 topics done. ★ marks optional topics, scheduled after the core track.
 
 | # | Topic | Status | Primary source |
 |---|---|---|---|
-| 00.1 | Mathematical toolkit: exponents, logs, series, induction, modular arithmetic | <span class="status-planned">⏳ Planned</span> | [WEISS Ch. 1 §1.2, pp. 2–8]({{WEISS_URL}}#page=21) |
-| 00.2 | Pointers, structs, dynamic memory & multidimensional arrays in C | <span class="status-planned">⏳ Planned</span> | [HSF Ch. 4 §4.1, pp. 135–139]({{HSF_URL}}#page=151) |
+| 00.1 | [Mathematical toolkit: exponents, logs, series, induction, modular arithmetic](math-toolkit.md) | <span class="status-done">✅ Done</span> | [WEISS Ch. 1 §1.2, pp. 2–8]({{WEISS_URL}}#page=21) |
+| 00.2 | [Pointers, structs, dynamic memory & multidimensional arrays in C](pointers-memory.md) | <span class="status-done">✅ Done</span> | [HSF Ch. 4 §4.1, pp. 135–139]({{HSF_URL}}#page=151) |
 | 00.3 | C++ for DSA: classes, references, move semantics, the Big-Five & RAII | <span class="status-planned">⏳ Planned</span> | [WEISS Ch. 1 §1.4, pp. 12–21]({{WEISS_URL}}#page=31) |
 | 00.4 | Generic programming: templates, comparators & function objects (void* vs templates) | <span class="status-planned">⏳ Planned</span> | [WEISS Ch. 1 §1.6, pp. 36–44]({{WEISS_URL}}#page=55) |
 | 00.5 | Recursion & the call stack | <span class="status-planned">⏳ Planned</span> | [WEISS Ch. 1 §1.3, pp. 8–12]({{WEISS_URL}}#page=27) |

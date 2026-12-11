@@ -6,10 +6,10 @@
 ## Phase status
 
 - [x] **Phase 1 — Book registry & master syllabus** (approved 2026-12-12)
-- [x] **Phase 2 — Repository & GitHub Pages scaffolding** (built and verified 2026-12-12; awaiting go-ahead for Phase 3)
-- [ ] **Phase 3 — Topic-by-topic synthesis** — 0 / 105 topics done · Core 0 / 81 · Optional 0 / 24
+- [x] **Phase 2 — Repository & GitHub Pages scaffolding** (built and verified 2026-12-12)
+- [ ] **Phase 3 — Topic-by-topic synthesis** (in progress) — 2 / 105 topics done · Core 2 / 81 · Optional 0 / 24
 
-**Next up:** Phase 3 → Core track → `00.1 Mathematical toolkit` (wait for the user to name the topic).
+**Next up:** Phase 3 → Core track → `00.3 C++ for DSA: classes, references, move semantics, the Big-Five & RAII` (wait for the user to name the topic).
 
 ## Phase 2 deliverables
 
@@ -65,18 +65,18 @@ Offsets were verified by checking all 1,048 numbered section headings across the
 
 *Prerequisites:* —
 
-- [ ] **00.1 Mathematical toolkit: exponents, logs, series, induction, modular arithmetic**
+- [x] **00.1 Mathematical toolkit: exponents, logs, series, induction, modular arithmetic**
   - Files: `docs/00-foundations/math-toolkit.md` · `src/c/foundations/math_toolkit.c` · `src/cpp/foundations/math_toolkit.cpp`
-  - Status: [ ] doc · [ ] C · [ ] C++ · [ ] gcc -Werror · [ ] g++ -Werror · [ ] sources.md regenerated
+  - Status: [x] doc · [x] C · [x] C++ · [x] gcc -Werror · [x] g++ -Werror · [x] sources.md regenerated
   - Sources:
     - ⭐ `WEISS` Ch. 1 *Programming: A General Overview* — §1.2 “Mathematics Review” — pp. 2–8 (PDF 21–27)
     - `CLRS` Ch. 3 *Growth of Functions* — §3.2 “Standard notations and common functions” — pp. 53–61 (PDF 74–82)
     - `CLRS` App. A *Summations* — §A.1–A.2 “Summation formulas and properties” → “Bounding summations” — pp. 1145–1157 (PDF 1166–1178)
     - `DSAME` Ch. 1 *Introduction* — §1.21 “Commonly used Logarithms and Summations” — pp. 31–32 (PDF 31–32)
   - Practice pool: `WEISS` Ch. 1 Exercises (pp. 46–48, PDF 65); `CLRS` Ch. 3 Problems (pp. 61–64, PDF 82); `DSAME` Ch. 1 Divide and Conquer Master Theorem: Problems & Solutions (pp. 33–34, PDF 33); `DSAME` Ch. 1 Algorithms Analysis: Problems & Solutions (pp. 38–60, PDF 38)
-- [ ] **00.2 Pointers, structs, dynamic memory & multidimensional arrays in C**
+- [x] **00.2 Pointers, structs, dynamic memory & multidimensional arrays in C**
   - Files: `docs/00-foundations/pointers-memory.md` · `src/c/foundations/pointers_memory.c` · `src/cpp/foundations/pointers_memory.cpp`
-  - Status: [ ] doc · [ ] C · [ ] C++ · [ ] gcc -Werror · [ ] g++ -Werror · [ ] sources.md regenerated
+  - Status: [x] doc · [x] C · [x] C++ · [x] gcc -Werror · [x] g++ -Werror · [x] sources.md regenerated
   - Sources:
     - ⭐ `HSF` Ch. 4 *Lists* — §4.1 “Pointers” — pp. 135–139 (PDF 151–155)
     - `HSF` Ch. 2 *Arrays And Structures* — §2.2 “Structures and Unions” — pp. 53–59 (PDF 69–75)
@@ -1064,3 +1064,4 @@ Offsets were verified by checking all 1,048 numbered section headings across the
 |---|---|---|---|
 | 2026-12-12 | 1 | Registered 6 books, verified page offsets, built 15-module syllabus with section/page mapping | Await approval → Phase 2 |
 | 2026-12-12 | 2 | Scaffolded repo: MkDocs Material config, book-link and nav hooks, sources generator, test runner, CI + Pages workflows, templates. Verified strict build (with and without local PDFs) and template compilation | Await topic name → Phase 3 |
+| 2026-12-12 | 3 | Batch 1: 00.1 Mathematical toolkit and 00.2 Pointers & memory — docs, C and C++ files; tests pass sanitized (-O0) and -O2 with gcc, and warning-free with clang; every citation checked against its PDF page; strict build passes | 00.3 C++ essentials |
